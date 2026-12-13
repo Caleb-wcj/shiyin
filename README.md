@@ -87,6 +87,8 @@ bash ~/ShiyinAndroid/build.sh
 - 原生库：`com.github.axet:lame:1.0.9` + `liblame:3.100`（LAME 3.100）
 - 没有使用 AndroidX / Gradle，直接用 aapt2 + javac + d8 + apksigner 构建
 - 签名证书：`keystore/shiyin.jks`，别名 `shiyin`，密码 `shiyin123456`
+##开发原因
+家里的长辈总想着发一些视频，但有些视频不提供音频下载功能故开发本软件（实际上原理特别简单但是怕学不会，所以把所有内容整合成一步，化到最简）
 
 ## 测试记录
 
