@@ -1,0 +1,9 @@
+/Users/wangchenjie/ShiyinAndroid/app/src/com/wangchenjie/shiyin/AudioExtractor.java
+/Users/wangchenjie/ShiyinAndroid/app/src/com/wangchenjie/shiyin/Resolver.java
+/Users/wangchenjie/ShiyinAndroid/app/src/com/wangchenjie/shiyin/Mp3Tagger.java
+/Users/wangchenjie/ShiyinAndroid/app/src/com/wangchenjie/shiyin/MainActivity.java
+/Users/wangchenjie/ShiyinAndroid/app/src/com/wangchenjie/shiyin/LinkParser.java
+/Users/wangchenjie/ShiyinAndroid/app/src/com/wangchenjie/shiyin/StorageHelper.java
+/Users/wangchenjie/ShiyinAndroid/app/src/com/wangchenjie/shiyin/Downloader.java
+/Users/wangchenjie/ShiyinAndroid/app/src/com/wangchenjie/shiyin/MediaInfo.java
+/Users/wangchenjie/ShiyinAndroid/build/gen/com/wangchenjie/shiyin/R.java
